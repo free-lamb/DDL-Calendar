@@ -1,0 +1,508 @@
+{
+ "year": 2027,
+ "items": [
+  {
+   "title": "AAAI",
+   "full": "AAAI Conference on Artificial Intelligence",
+   "rank": "A",
+   "field": "AI",
+   "announced": true,
+   "link": "https://aaai.org/conference/aaai/aaai-27/",
+   "date": "February 16-23, 2027",
+   "place": "Montréal, Québec, Canada",
+   "deadlines": [
+    {
+     "at": 1785326399000,
+     "abstractAt": 1784721599000,
+     "comment": ""
+    }
+   ],
+   "prev": {
+    "year": 2026,
+    "at": 1754135999000
+   }
+  },
+  {
+   "title": "AAMAS",
+   "full": "International Conference on Autonomous Agents and Multiagent Systems",
+   "rank": "B",
+   "field": "AI",
+   "announced": true,
+   "link": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/",
+   "date": "May 3-7, 2027",
+   "place": "Hanoi, Vietnam",
+   "deadlines": [
+    {
+     "at": 1791547199000,
+     "abstractAt": 1790942399000,
+     "comment": "Main track"
+    },
+    {
+     "at": 1797076799000,
+     "abstractAt": null,
+     "comment": "AAAI fast track; eligible AAAI-27 Main Technical Track resubmissions only"
+    }
+   ],
+   "prev": {
+    "year": 2026,
+    "at": 1760011199000
+   }
+  },
+  {
+   "title": "ACL",
+   "full": "Annual Meeting of the Association for Computational Linguistics",
+   "rank": "A",
+   "field": "AI",
+   "announced": true,
+   "link": "https://2027.aclweb.org/",
+   "date": "August 20-22, 2027",
+   "place": "Kyoto, Japan",
+   "deadlines": [
+    {
+     "at": 1799150399000,
+     "abstractAt": null,
+     "comment": "ARR Submission"
+    }
+   ],
+   "prev": {
+    "year": 2026,
+    "at": 1759838399000
+   }
+  },
+  {
+   "title": "COLING",
+   "full": "International Conference on Computational Linguistics",
+   "rank": "B",
+   "field": "AI",
+   "announced": true,
+   "link": "https://2027.coling-iccl.org/",
+   "date": "May 9-14 (in-person) and 6-7 (virtual), 2027",
+   "place": "Macau SAR, China / Online",
+   "deadlines": [
+    {
+     "at": 1791892799000,
+     "abstractAt": null,
+     "comment": ""
+    }
+   ],
+   "prev": {
+    "year": 2025,
+    "at": 1718539199000
+   }
+  },
+  {
+   "title": "COLT",
+   "full": "Annual Conference on Learning Theory",
+   "rank": "B",
+   "field": "AI",
+   "announced": true,
+   "link": "https://learningtheory.org/colt2027/",
+   "date": "June 28 - July 2, 2027",
+   "place": "Tokyo, Japan",
+   "deadlines": [
+    {
+     "at": 1801310399000,
+     "abstractAt": null,
+     "comment": "Expected rebuttal March 29 - April 2; author notification on or before May 3."
+    }
+   ],
+   "prev": {
+    "year": 2026,
+    "at": 1770292799000
+   }
+  },
+  {
+   "title": "CVPR",
+   "full": "IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+   "rank": "A",
+   "field": "AI",
+   "announced": true,
+   "link": "https://cvpr.thecvf.com/Conferences/2027",
+   "date": "June 22-25, 2027",
+   "place": "Seattle, WA, United States",
+   "deadlines": [
+    {
+     "at": 1794916799000,
+     "abstractAt": 1794398399000,
+     "comment": ""
+    }
+   ],
+   "prev": {
+    "year": 2026,
+    "at": 1763121599000
+   }
+  },
+  {
+   "title": "ECAI",
+   "full": "European Conference on Artificial Intelligence",
+   "rank": "B",
+   "field": "AI",
+   "announced": true,
+   "link": "https://ecai2027.org/",
+   "date": "October 2-7, 2027",
+   "place": "Athens, Greece",
+   "deadlines": [
+    {
+     "at": 1807790399000,
+     "abstractAt": null,
+     "comment": ""
+    }
+   ],
+   "prev": {
+    "year": 2026,
+    "at": 1768910399000
+   }
+  },
+  {
+   "title": "ECCV",
+   "full": "European Conference on Computer Vision",
+   "rank": "B",
+   "field": "AI",
+   "announced": false,
+   "link": "https://eccv.ecva.net/",
+   "date": "",
+   "place": "",
+   "deadlines": [],
+   "prev": {
+    "year": 2026,
+    "at": 1772748000000
+   }
+  },
+  {
+   "title": "EMNLP",
+   "full": "The annual Conference on Empirical Methods in Natural Language Processing",
+   "rank": "B",
+   "field": "AI",
+   "announced": false,
+   "link": "https://2026.emnlp.org/",
+   "date": "",
+   "place": "",
+   "deadlines": [],
+   "prev": {
+    "year": 2026,
+    "at": 1779796799000
+   }
+  },
+  {
+   "title": "ICAPS",
+   "full": "International Conference on Automated Planning and Scheduling",
+   "rank": "B",
+   "field": "AI",
+   "announced": true,
+   "link": "https://icaps27.icaps-conference.org/",
+   "date": "June 27 - July 2, 2027",
+   "place": "Columbia, SC, USA",
+   "deadlines": [
+    {
+     "at": 1797335999000,
+     "abstractAt": 1796731199000,
+     "comment": ""
+    }
+   ],
+   "prev": {
+    "year": 2026,
+    "at": 1765281599000
+   }
+  },
+  {
+   "title": "ICCBR",
+   "full": "International Conference on Case-Based Reasoning",
+   "rank": "B",
+   "field": "AI",
+   "announced": false,
+   "link": "https://2026.iccbr.org/",
+   "date": "",
+   "place": "",
+   "deadlines": [],
+   "prev": {
+    "year": 2026,
+    "at": 1774699199000
+   }
+  },
+  {
+   "title": "ICCV",
+   "full": "IEEE International Conference on Computer Vision",
+   "rank": "A",
+   "field": "AI",
+   "announced": true,
+   "link": "https://iccv.thecvf.com/Conferences/2027",
+   "date": "October 5-7, 2027",
+   "place": "Hong Kong, China",
+   "deadlines": [],
+   "prev": {
+    "year": 2025,
+    "at": 1741427999000
+   }
+  },
+  {
+   "title": "ICLR",
+   "full": "International Conference on Learning Representations",
+   "rank": "A",
+   "field": "AI",
+   "announced": true,
+   "link": "https://iclr.cc/Conferences/2027",
+   "date": "April 26-28, 2027",
+   "place": "San Francisco, CA, USA",
+   "deadlines": [
+    {
+     "at": 1790423999000,
+     "abstractAt": 1789819199000,
+     "comment": ""
+    }
+   ],
+   "prev": {
+    "year": 2026,
+    "at": 1758801599000
+   }
+  },
+  {
+   "title": "ICML",
+   "full": "International Conference on Machine Learning",
+   "rank": "A",
+   "field": "AI",
+   "announced": true,
+   "link": "https://icml.cc/Conferences/2027",
+   "date": "August 2-4, 2027",
+   "place": "Riocentro, Rio de Janeiro, Brazil",
+   "deadlines": [],
+   "prev": {
+    "year": 2026,
+    "at": 1769687999000
+   }
+  },
+  {
+   "title": "ICRA",
+   "full": "IEEE International Conference on Robotics and Automation",
+   "rank": "B",
+   "field": "AI",
+   "announced": true,
+   "link": "https://2027.ieee-icra.org/",
+   "date": "May 24-28, 2027",
+   "place": "Seoul, Republic of Korea",
+   "deadlines": [
+    {
+     "at": 1789631999000,
+     "abstractAt": null,
+     "comment": "Extended submission deadline"
+    }
+   ],
+   "prev": {
+    "year": 2026,
+    "at": 1758009599000
+   }
+  },
+  {
+   "title": "IJCAI",
+   "full": "International Joint Conference on Artificial Intelligence",
+   "rank": "B",
+   "field": "AI",
+   "announced": true,
+   "link": "https://2027.ijcai.org/",
+   "date": "August 7-13, 2027",
+   "place": "Kyoto, Japan",
+   "deadlines": [
+    {
+     "at": 1799755199000,
+     "abstractAt": 1799150399000,
+     "comment": "Separate satellite event: August 15-17, 2027, Hengqin, China"
+    }
+   ],
+   "prev": {
+    "year": 2026,
+    "at": 1768910399000
+   }
+  },
+  {
+   "title": "KR",
+   "full": "International Conference on Principles of Knowledge Representation and Reasoning",
+   "rank": "B",
+   "field": "AI",
+   "announced": true,
+   "link": "https://kr.org/KR2027/",
+   "date": "September 21-24, 2027",
+   "place": "Buenos Aires, Argentina",
+   "deadlines": [
+    {
+     "at": 1808999999000,
+     "abstractAt": 1808567999000,
+     "comment": "Main track; author response period: June 15-18, 2027"
+    }
+   ],
+   "prev": {
+    "year": 2026,
+    "at": 1771070399000
+   }
+  },
+  {
+   "title": "NAACL",
+   "full": "The Annual Conference of the North American Chapter of the Association for Computational Linguistics",
+   "rank": "B",
+   "field": "AI",
+   "announced": true,
+   "link": "https://2027.naacl.org/",
+   "date": "June 1-5, 2027",
+   "place": "San Francisco, California, USA",
+   "deadlines": [
+    {
+     "at": 1791892799000,
+     "abstractAt": null,
+     "comment": "ARR Submission"
+    },
+    {
+     "at": 1798113599000,
+     "abstractAt": null,
+     "comment": "NAACL commitment after ARR meta-reviews; reviewed papers only"
+    }
+   ],
+   "prev": {
+    "year": 2025,
+    "at": 1729079999000
+   }
+  },
+  {
+   "title": "NeurIPS",
+   "full": "Conference on Neural Information Processing Systems",
+   "rank": "A",
+   "field": "AI",
+   "announced": false,
+   "link": "https://neurips.cc/Conferences/2026",
+   "date": "",
+   "place": "",
+   "deadlines": [],
+   "prev": {
+    "year": 2026,
+    "at": 1778155199000
+   }
+  },
+  {
+   "title": "PPSN",
+   "full": "International Conference on Parallel Problem Solving From Nature",
+   "rank": "B",
+   "field": "AI",
+   "announced": false,
+   "link": "https://ppsn2026.disi.unitn.it/",
+   "date": "",
+   "place": "",
+   "deadlines": [],
+   "prev": {
+    "year": 2026,
+    "at": 1774785599000
+   }
+  },
+  {
+   "title": "UAI",
+   "full": "Conference on Uncertainty in Artificial Intelligence",
+   "rank": "B",
+   "field": "AI",
+   "announced": false,
+   "link": "https://www.auai.org/uai2026/",
+   "date": "",
+   "place": "",
+   "deadlines": [],
+   "prev": {
+    "year": 2026,
+    "at": 1772107199000
+   }
+  },
+  {
+   "title": "CIKM",
+   "full": "ACM International Conference on Information and Knowledge Management",
+   "rank": "B",
+   "field": "IR",
+   "announced": false,
+   "link": "https://cikm2026.diag.uniroma1.it/",
+   "date": "",
+   "place": "",
+   "deadlines": [],
+   "prev": {
+    "year": 2026,
+    "at": 1779623999000
+   }
+  },
+  {
+   "title": "RecSys",
+   "full": "ACM Conference on Recommender Systems",
+   "rank": "B",
+   "field": "IR",
+   "announced": true,
+   "link": "https://recsys.acm.org/recsys27/",
+   "date": "August 23-27, 2027",
+   "place": "Honolulu, O‘ahu, Hawaii, USA",
+   "deadlines": [],
+   "prev": {
+    "year": 2026,
+    "at": 1776859199000
+   }
+  },
+  {
+   "title": "SIGIR",
+   "full": "International Conference on Research on Development in Information Retrieval",
+   "rank": "A",
+   "field": "IR",
+   "announced": true,
+   "link": "https://sigir2027.org/",
+   "date": "July 18-24, 2027",
+   "place": "San Jose, California, USA",
+   "deadlines": [
+    {
+     "at": 1800619199000,
+     "abstractAt": 1800014399000,
+     "comment": ""
+    }
+   ],
+   "prev": {
+    "year": 2026,
+    "at": 1769169599000
+   }
+  },
+  {
+   "title": "WSDM",
+   "full": "International Conference on Web Search and Data Mining",
+   "rank": "B",
+   "field": "IR",
+   "announced": true,
+   "link": "https://wsdm-conference.org/2027/",
+   "date": "February 15 - 19, 2027",
+   "place": "Cordis, Hong Kong SAR, China",
+   "deadlines": [
+    {
+     "at": 1787659199000,
+     "abstractAt": 1787054399000,
+     "comment": "Full Paper"
+    },
+    {
+     "at": 1795003199000,
+     "abstractAt": null,
+     "comment": "Short Paper"
+    }
+   ],
+   "prev": {
+    "year": 2026,
+    "at": 1755259199000
+   }
+  },
+  {
+   "title": "WWW",
+   "full": "International World Wide Web Conferences",
+   "rank": "A",
+   "field": "IR",
+   "announced": true,
+   "link": "https://www2027.thewebconf.org/",
+   "date": "May 10 - 14, 2027",
+   "place": "Dublin, Ireland",
+   "deadlines": [
+    {
+     "at": 1793015999000,
+     "abstractAt": 1792411199000,
+     "comment": ""
+    }
+   ],
+   "prev": {
+    "year": 2026,
+    "at": 1759924799000
+   }
+  }
+ ],
+ "fetchedAt": 1794550630514,
+ "source": "https://ccfddl.com/conference/allconf.yml"
+}

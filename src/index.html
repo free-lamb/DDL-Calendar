@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>桌面日历</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="dark">
+  <div id="panel" class="panel">
+    <section id="compact-view" aria-label="日程摘要"></section>
+    <header id="header" class="header"></header>
+    <main id="segments" class="segments"></main>
+    <footer class="footer">
+      <label class="quick">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M3 8h10" /></svg>
+        <input id="quick" type="text" autocomplete="off" spellcheck="false" placeholder="添加日程，如“明天 15:30 开会”">
+      </label>
+      <button id="btn-settings" class="icon-btn" title="设置" aria-label="设置">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path fill="currentColor" stroke="none" fill-rule="evenodd"
+                d="M9.25 4.49L9.65 2.15Q9.73 1.5 10.35 1.5L13.65 1.5Q14.27 1.5 14.35 2.15L14.75 4.49
+                   A8 8 0 0 1 17.13 5.86L19.36 5.04Q19.96 4.78 20.27 5.32L21.92 8.18Q22.23 8.72 21.71 9.11L19.88 10.63
+                   A8 8 0 0 1 19.88 13.37L21.71 14.89Q22.23 15.28 21.92 15.82L20.27 18.68Q19.96 19.22 19.36 18.96L17.13 18.14
+                   A8 8 0 0 1 14.75 19.51L14.35 21.85Q14.27 22.5 13.65 22.5L10.35 22.5Q9.73 22.5 9.65 21.85L9.25 19.51
+                   A8 8 0 0 1 6.87 18.14L4.64 18.96Q4.04 19.22 3.73 18.68L2.08 15.82Q1.77 15.28 2.29 14.89L4.12 13.37
+                   A8 8 0 0 1 4.12 10.63L2.29 9.11Q1.77 8.72 2.08 8.18L3.73 5.32Q4.04 4.78 4.64 5.04L6.87 5.86A8 8 0 0 1 9.25 4.49Z
+                   M16 12a4 4 0 1 1-8 0 4 4 0 1 1 8 0Z" />
+        </svg>
+      </button>
+    </footer>
+    <div id="grip" class="grip" title="拖动调整大小"></div>
+    <div id="toast" class="toast" hidden></div>
+    <div id="sheet-layer" class="sheet-layer" hidden></div>
+  </div>
+  <script src="shared.js"></script>
+  <script src="agenda.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
