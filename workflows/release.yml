@@ -1,0 +1,76 @@
+name: Draft Windows release
+
+on:
+  push:
+    tags: ['v*.*.*']
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Check the version and release notes
+        shell: pwsh
+        run: |
+          $tag = $env:GITHUB_REF_NAME
+          $version = (Get-Content -Raw -LiteralPath package.json | ConvertFrom-Json).version
+          if ($tag -cne "v$version") {
+            throw "Expected the tag v$version to match package.json"
+          }
+          if (-not (Test-Path -LiteralPath "docs/releases/$tag.md" -PathType Leaf)) {
+            throw "Missing docs/releases/$tag.md"
+          }
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+          architecture: x64
+          package-manager-cache: false
+      - run: npm ci
+      - run: npm test
+      - run: npm run release
+      - uses: actions/upload-artifact@v6
+        with:
+          name: windows-release
+          path: |
+            dist/DeskCalendar-${{ github.ref_name }}-win-x64.zip
+            dist/DeskCalendar-${{ github.ref_name }}-win-x64.zip.sha256
+            docs/releases/${{ github.ref_name }}.md
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 7
+
+  # Keep the write token out of the job that runs npm and project code.
+  draft:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v7
+        with:
+          name: windows-release
+      - name: Verify the Windows archive
+        working-directory: dist
+        run: |
+          archive="DeskCalendar-${GITHUB_REF_NAME}-win-x64.zip"
+          test -s "$archive"
+          sha256sum --check "$archive.sha256"
+      - name: Create a draft for review
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          archive="dist/DeskCalendar-${GITHUB_REF_NAME}-win-x64.zip"
+          notes="docs/releases/${GITHUB_REF_NAME}.md"
+          test -s "$notes"
+          if gh release view "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo "A release already exists for this tag. Leaving it unchanged."
+            exit 0
+          fi
+          gh release create "$GITHUB_REF_NAME" "$archive" "$archive.sha256" \
+            --repo "$GITHUB_REPOSITORY" --verify-tag --draft \
+            --title "DeskCalendar $GITHUB_REF_NAME" --notes-file "$notes"

@@ -1,0 +1,26 @@
+name: 提出功能建议
+description: 介绍你使用日历时遇到的困难和希望的改进。
+body:
+  - type: markdown
+    attributes:
+      value: |
+        建议会公开。请使用虚构的日程和待办，截屏时遮住个人信息和真实路径。
+  - type: textarea
+    id: scenario
+    attributes:
+      label: 使用场景
+      description: 你想完成什么事？现在的哪一步不方便？
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 希望怎样改进
+      description: 可以用一个具体例子说明操作过程和期望结果。
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: 其他方案（可选）
+      description: 你目前如何处理这个问题？还试过哪些方法？
