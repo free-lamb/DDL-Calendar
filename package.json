@@ -1,0 +1,27 @@
+{
+  "name": "desk-calendar",
+  "productName": "DeskCalendar",
+  "version": "1.4.0",
+  "author": "free-lamb",
+  "license": "MIT",
+  "description": "Windows 桌面日历，支持中文快速录入、重复日程、待办截止日和折叠视图",
+  "engines": { "node": ">=22.12.0" },
+  "main": "main.js",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test tests/*.test.js",
+    "icon": "electron scripts/make-icon.js",
+    "ddl": "node scripts/update-ddl.js",
+    "pack": "node scripts/pack.mjs",
+    "release": "node scripts/pack.mjs --release"
+  },
+  "dependencies": {
+    "js-yaml": "^4.3.2",
+    "koffi": "^3.3.6"
+  },
+  "devDependencies": {
+    "@electron/packager": "^20.3.0",
+    "electron": "^45.2.1"
+  }
+}
